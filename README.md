@@ -1,33 +1,27 @@
-# Ex.No:06 JavaScript Calculator
-## Date:
-## AIM
+# Simple Calculator
 
-To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
+A beginner-friendly calculator built using **HTML, CSS and JavaScript**.
 
-## ALGORITHM
+## Features
+- Addition, subtraction, multiplication and division
+- Decimal number support
+- Clear (`C`) and Delete (`DEL`) buttons
+- Error handling, including division by zero
+- Keyboard support
 
-1. Create an HTML page to design the calculator interface.
-2. Create a display field to show the numbers and calculation results.
-3. Create buttons for digits from 0 to 9 and arithmetic operators.
-4. Use CSS to arrange and style the calculator buttons and display.
-5. Write JavaScript functions to handle button clicks.
-6. Store the entered numbers and operators in the calculator display.
-7. Use JavaScript to evaluate the arithmetic expression.
-8. Display the calculated result on the calculator screen.
-9. Provide a clear button to reset the calculator.
-10. Test the calculator with different arithmetic operations.
+## Files
+- `index.html` — complete calculator code (HTML, CSS and JavaScript)
+- `output.png` — screenshot-style preview of the calculator
 
-## PROGRAM
+## Run the calculator
+Open `index.html` in any web browser.
 
+## Publish with GitHub Pages
+1. Upload `index.html`, `README.md` and `output.png` to your repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch `main` and folder `/(root)`, then click **Save**.
+5. Open the published Pages link to use the calculator.
 
-
-## OUTPUT
-
-
-## RESULT
-
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
-
-## RESULT
-
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
+## Output Preview
+![Simple Calculator output](output.png)
