@@ -155,7 +155,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 
 ## OUTPUT
-<img width="400" height="590" alt="image" src="https://github.com/user-attachments/assets/154a2207-3cab-481a-8dd2-d250b8c76d84" />
+
+<img width="1912" height="962" alt="image" src="https://github.com/user-attachments/assets/ba23f563-636a-439c-b385-1081d4d9e19c" />
 
 
 ## RESULT
