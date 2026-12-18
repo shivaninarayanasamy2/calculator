@@ -17,10 +17,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 9. Provide a clear button to reset the calculator.
 10. Test the calculator with different arithmetic operations.
 ## PROGRAM
+```
 <html>
-<head>
-    <title>Simple Calculator</title>
-
     <style>
         body {
             font-family: Arial;
@@ -69,8 +67,6 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
             color: white;
         }
     </style>
-</head>
-
 <body>
 
 <div class="calculator">
@@ -155,7 +151,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 </body>
 </html>
-
+```
 
 
 ## OUTPUT
